@@ -1,3 +1,23 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth bg-ground;
+  }
+
+  body {
+    @apply m-0 bg-ground font-sans text-base leading-relaxed text-muted antialiased;
+  }
+
+  a:focus-visible {
+    @apply rounded-md outline outline-2 outline-offset-4 outline-mint;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

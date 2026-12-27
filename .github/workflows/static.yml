@@ -2,9 +2,9 @@
 name: Deploy static content to Pages
 
 on:
-  # Runs on pushes targeting the default branch
+  # Runs on pushes to prod, the branch that is published
   push:
-    branches: ["main"]
+    branches: ["prod"]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -31,9 +31,11 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: "22"
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+      - name: Run tests
+        run: npm test -- --watchAll=false
       - name: Build React app
         run: npm run build
       - name: Upload artifact

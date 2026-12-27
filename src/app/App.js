@@ -1,22 +1,19 @@
-import { StickyNavbar } from '../features/navbar/components';
-import { About } from '../features/about/components';
-import { Home } from '../features/home/components';
-import { Contact } from '../features/contact/components';
-import { Footer } from '../features/footer/components';
+import { Contact } from "../features/contact";
+import { Experience } from "../features/experience";
+import { Header } from "../features/header";
+import { Hero } from "../features/hero";
+import { Projects } from "../features/projects";
 
 function App() {
   return (
-    <div className="App">
-      <StickyNavbar />
-      {/* <IconsOverlay /> */}
-      <Home />
-      <About />
-      {/* section stack */}
-      {/* section projects */}
-      {/* section contact */}
-      <Contact />
-      {/* footer */}
-      <Footer />
+    <div className="mx-auto flex max-w-[720px] flex-col gap-[88px] px-6">
+      <Header />
+      <main className="flex flex-col gap-[88px]">
+        <Hero />
+        <Projects />
+        <Experience />
+        <Contact />
+      </main>
     </div>
   );
 }

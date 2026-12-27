@@ -1,2 +1,3 @@
-export { default as IconLink } from "./IconLink";
-export { default as Section } from "./Section";
+export * from "./ButtonLink";
+export * from "./SectionTitle";
+export * from "./links";
