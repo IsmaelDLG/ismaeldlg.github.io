@@ -3,8 +3,8 @@ export const projects = [
     name: "AI Chat",
     url: "https://github.com/IsmaelDLG/ai_chat",
     description:
-      "A full stack chat application that connects to local or remote language models. Replies stream in as they are written, conversations are saved, and the model can search the web when it needs to.",
-    stack: ["FastAPI", "React", "TypeScript", "PostgreSQL", "Docker", "GitHub Actions"],
+      "A full stack chat application that connects to local or remote language models. Replies stream in as they are written, conversations are saved, and the model can search the web when it needs to. It is deployed to Azure with infrastructure as code and continuous deployment.",
+    stack: ["FastAPI", "React", "TypeScript", "PostgreSQL", "Docker", "GitHub Actions", "Azure", "Bicep"],
     icon: {
       background: "#17382c",
       stroke: "#6ee7b7",
