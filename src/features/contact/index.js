@@ -1,8 +1,8 @@
-import { EMAIL, SectionTitle } from "../../components";
+import { EMAIL, Section, SectionTitle } from "../../components";
 
 export function Contact() {
   return (
-    <section id="contact" className="flex flex-col gap-3 border-t border-line pb-16 pt-10">
+    <Section id="contact" className="gap-3">
       <SectionTitle>Get in touch</SectionTitle>
       <p>Have a project in mind, or just want to say hello? Write to me.</p>
       <a
@@ -11,6 +11,6 @@ export function Contact() {
       >
         {EMAIL}
       </a>
-    </section>
+    </Section>
   );
 }

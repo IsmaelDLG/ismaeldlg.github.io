@@ -1,4 +1,4 @@
-import { SectionTitle } from "../../components";
+import { Section, SectionTitle } from "../../components";
 import { projects } from "./projects";
 
 function ProjectIcon({ background, stroke, paths }) {
@@ -46,11 +46,11 @@ function ProjectCard({ name, url, description, stack, icon }) {
 
 export function Projects() {
   return (
-    <section id="projects" className="flex scroll-mt-8 flex-col gap-6">
+    <Section id="projects" className="gap-6">
       <SectionTitle>Projects</SectionTitle>
       {projects.map((project) => (
         <ProjectCard key={project.name} {...project} />
       ))}
-    </section>
+    </Section>
   );
 }

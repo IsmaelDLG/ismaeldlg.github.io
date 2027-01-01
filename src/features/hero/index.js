@@ -1,8 +1,8 @@
-import { ButtonLink, CV_URL, EMAIL, GITHUB_URL, LINKEDIN_URL } from "../../components";
+import { ButtonLink, CV_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, Section } from "../../components";
 
 export function Hero() {
   return (
-    <section id="top" className="flex flex-col gap-7">
+    <Section id="top" className="gap-7">
       <div className="flex flex-wrap items-center gap-5">
         <img
           src={`${process.env.PUBLIC_URL}/avatar.webp`}
@@ -32,6 +32,6 @@ export function Hero() {
           Download CV
         </ButtonLink>
       </div>
-    </section>
+    </Section>
   );
 }

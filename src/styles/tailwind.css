@@ -11,13 +11,63 @@
     @apply m-0 bg-ground font-sans text-base leading-relaxed text-muted antialiased;
   }
 
-  a:focus-visible {
+  a:focus-visible,
+  button:focus-visible {
     @apply rounded-md outline outline-2 outline-offset-4 outline-mint;
+  }
+
+  /* Al navegar con teclado, el enlace enfocado no queda bajo la franja difuminada. */
+  a {
+    scroll-margin-block: 18vh;
   }
 
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
+  }
+}
+
+@layer components {
+  .edge-blur {
+    --edge: to top;
+    @apply pointer-events-none fixed inset-x-0 z-10 h-0 print:hidden;
+    /* Además del desenfoque, el contenido se funde con el fondo. */
+    background: linear-gradient(var(--edge), transparent, theme("colors.ground"));
+  }
+
+  .edge-blur-top {
+    @apply top-0;
+  }
+
+  .edge-blur-bottom {
+    --edge: to bottom;
+    @apply bottom-0;
+  }
+
+  .edge-blur > div {
+    @apply absolute inset-0;
+    backdrop-filter: blur(var(--blur));
+    mask-image: linear-gradient(var(--edge), transparent var(--from), black calc(var(--from) + 25%));
+  }
+
+  .edge-blur > :nth-child(1) {
+    --blur: 1px;
+    --from: 0%;
+  }
+
+  .edge-blur > :nth-child(2) {
+    --blur: 3px;
+    --from: 25%;
+  }
+
+  .edge-blur > :nth-child(3) {
+    --blur: 6px;
+    --from: 50%;
+  }
+
+  .edge-blur > :nth-child(4) {
+    --blur: 12px;
+    --from: 75%;
   }
 }

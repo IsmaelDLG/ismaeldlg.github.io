@@ -1,3 +1,4 @@
+import { EdgeBlur, ScrollTopButton } from "../components";
 import { Contact } from "../features/contact";
 import { Experience } from "../features/experience";
 import { Header } from "../features/header";
@@ -6,14 +7,16 @@ import { Projects } from "../features/projects";
 
 function App() {
   return (
-    <div className="mx-auto flex max-w-[720px] flex-col gap-[88px] px-6">
+    <div className="relative mx-auto max-w-[720px] px-6">
+      <EdgeBlur />
       <Header />
-      <main className="flex flex-col gap-[88px]">
+      <main>
         <Hero />
         <Projects />
         <Experience />
         <Contact />
       </main>
+      <ScrollTopButton />
     </div>
   );
 }

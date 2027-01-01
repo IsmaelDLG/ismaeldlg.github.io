@@ -6,7 +6,7 @@ const links = [
 
 export function Header() {
   return (
-    <header className="-mb-4 flex flex-wrap items-center justify-between gap-x-6 pt-7 text-heading">
+    <header className="absolute inset-x-6 top-0 z-20 flex flex-wrap items-center justify-between gap-x-6 pt-7 text-heading">
       <a href="#top" className="inline-flex min-h-[44px] items-center font-semibold hover:text-mint">
         Ismael de la Gracia
       </a>

@@ -1,4 +1,4 @@
-import { SectionTitle } from "../../components";
+import { Section, SectionTitle } from "../../components";
 import { education, jobs } from "./timeline";
 
 function TimelineItem({ period, title, description, stack }) {
@@ -16,7 +16,7 @@ function TimelineItem({ period, title, description, stack }) {
 
 export function Experience() {
   return (
-    <section id="experience" className="flex scroll-mt-8 flex-col gap-8">
+    <Section id="experience" className="gap-8">
       <SectionTitle>Experience</SectionTitle>
       {jobs.map((job) => (
         <TimelineItem key={job.title} {...job} />
@@ -24,6 +24,6 @@ export function Experience() {
       <div className="border-t border-line pt-8">
         <TimelineItem {...education} />
       </div>
-    </section>
+    </Section>
   );
 }
